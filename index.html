@@ -434,7 +434,7 @@
   .temas{padding:5rem 0;}
   .temas-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1rem;}
   @media(min-width:768px){.temas-grid{grid-template-columns:repeat(3,1fr);}}
-  @media(min-width:1024px){.temas-grid{grid-template-columns:repeat(5,1fr);}}
+  @media(min-width:1024px){.temas-grid{grid-template-columns:repeat(6,1fr);}}
   .tema-card{position:relative; border-radius:1.2rem; overflow:hidden; aspect-ratio:3/4; cursor:default;}
   .tema-card img{width:100%; height:100%; object-fit:cover; transition:transform .5s;}
   .tema-card:hover img{transform:scale(1.1);}
@@ -769,7 +769,7 @@
             <div class="body"><span class="tag">Serviço volante incluso</span><h3>Prato quente &amp; Lanchinho</h3><p>Estrogonofe de frango, penne ao molho bolonhesa e escondidinho, além de batata frita, pão de queijo, nuggets, pipoca e mini pizza.</p></div>
           </div>
           <div class="buffet-card">
-            <div class="photo"><img src="assets/img/buffet_bolo.webp" alt="Bolo e doces" loading="lazy"></div>
+            <div class="photo"><img src="assets/img/buffet_bolo_frozen.webp" alt="Bolo e doces" loading="lazy"></div>
             <div class="body"><span class="tag">Doces</span><h3>Bolo &amp; Docinhos</h3><p>Bolo de corte com massa e recheio à sua escolha, mais docinhos variados servidos após o parabéns.</p></div>
           </div>
           <div class="buffet-card">
@@ -890,6 +890,7 @@
           <div class="tema-card"><img src="assets/img/tema_babyshark.webp" alt="Tema Baby Shark" loading="lazy"><div class="label">Baby Shark</div></div>
           <div class="tema-card"><img src="assets/img/tema_safari.webp" alt="Tema Safari" loading="lazy"><div class="label">Safari</div></div>
           <div class="tema-card"><img src="assets/img/tema_f1.webp" alt="Tema Corrida" loading="lazy"><div class="label">Corrida</div></div>
+          <div class="tema-card"><img src="assets/img/tema_frozen.webp" alt="Tema Frozen" loading="lazy"><div class="label">Frozen</div></div>
         </div>
         <p class="temas-note">Conte pra gente o tema da festa. A equipe cuida do resto.</p>
       </div>
@@ -1104,7 +1105,7 @@
           "assets/img/espaco_papai.webp", "assets/img/diversao_piscina_criancas.webp", "assets/img/espaco_salao_mesas.webp",
           "assets/img/momento_letreiro.webp", "assets/img/buffet_salgados.webp",
           "assets/img/brinq_roda_gigante.webp", "assets/img/tema_dino.webp", "assets/img/diversao_paraquedas.webp",
-          "assets/img/espaco_estacionamento.webp", "assets/img/buffet_bolo.webp"
+          "assets/img/espaco_estacionamento.webp", "assets/img/buffet_bolo_frozen.webp"
         ];
         const rows = [
           {el: document.getElementById('bgRow1'), items: bgPhotos.slice(0,5)},
@@ -1144,16 +1145,20 @@
         {src:"assets/img/brinq_roda_gigante.webp", tag:"Brinquedão"},
         {src:"assets/img/espaco_campinho.webp", tag:"Campinho"},
         {src:"assets/img/momento_letreiro.webp", tag:"Momentos"},
+        {src:"assets/img/tema_frozen.webp", tag:"Tema Frozen"},
+        {src:"assets/img/doces_frozen_biscoito.webp", tag:"Biscoitos decorados"},
       ];
       const rowBItems = [
         {src:"assets/img/diversao_paraquedas.webp", tag:"Recreação"},
-        {src:"assets/img/buffet_bolo.webp", tag:"Bolo"},
+        {src:"assets/img/buffet_bolo_frozen.webp", tag:"Bolo"},
         {src:"assets/img/espaco_papai.webp", tag:"Espaço do Papai"},
         {src:"assets/img/brinq_looping.webp", tag:"Looping"},
         {src:"assets/img/tema_unicornio.webp", tag:"Tema Unicórnio"},
         {src:"assets/img/espaco_playground.webp", tag:"Playground"},
         {src:"assets/img/tema_safari.webp", tag:"Tema Safari"},
         {src:"assets/img/momento_entrada.webp", tag:"Decoração"},
+        {src:"assets/img/doces_frozen_picole.webp", tag:"Docinhos"},
+        {src:"assets/img/lembrancinha_frozen.webp", tag:"Lembrancinhas"},
       ];
       function buildRow(el, items){
         const cardsHtml = items.map(i=>`<div class="marquee-card"><img src="${i.src}" alt="${i.tag}" loading="eager" decoding="async"><span class="chip">${i.tag}</span></div>`).join('');
